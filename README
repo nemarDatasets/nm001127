@@ -1,0 +1,37 @@
+# Raw EEG dataset for manuscript: Preserved sensory processing but hampered conflict detection when stimulus input is task-irrelevant
+
+## What this dataset is
+
+BIDS (raw) EEG dataset: Raw EEG dataset for manuscript: Preserved sensory processing but hampered conflict detection when stimulus input is task-irrelevant. This deposit contains 32 participant(s); 216 EEG recording(s); task(s): cd1, cd2, hrdm, ld, vo, vrdm. Source record: https://uvaauas.figshare.com/articles/dataset/Raw_EEG_dataset_for_manuscript_Preserved_sensory_processing_but_hampered_conflict_detection_when_stimulus_input_is_task-irrelevant/14709420.
+This dataset includes the raw EEG data from 6 behavioral tasks belonging to two different experiments. For each experiment 24 human participants were recruited. The files are stored within a .zip file, for every task. Note that the VRDM task consists of 2 .zip files, these have to be unpacked and merged in a single folder called VRDM.
+
+This BIDS dataset contains 216 recordings (216 BDF) from 32 subject labels, 104.2 h of data in total (measured from the file headers).
+
+
+## Citation and contact
+
+S.A. Nuiten. "Raw EEG dataset for manuscript: Preserved sensory processing but hampered conflict detection when stimulus input is task-irrelevant". https://uvaauas.figshare.com/articles/dataset/Raw_EEG_dataset_for_manuscript_Preserved_sensory_processing_but_hampered_conflict_detection_when_stimulus_input_is_task-irrelevant/14709420. This deposit is a signal-identical BIDS conversion of that release.
+
+## Source
+Upstream record: Raw EEG dataset for manuscript: Preserved sensory processing but hampered conflict detection when stimulus input is task-irrelevant, https://doi.org/10.21942/uva.14709420.v1 (CC-BY-4.0), retrieved 2026-12-05.
+Associated publication: https://doi.org/10.1101/2020.10.31.363192
+
+## What was converted
+- Every EEG/physiological recording in EDF, BDF, BrainVision or WFDB format found in the upstream record, one BIDS recording per upstream file. Subject, session, task and run labels come from the upstream file and folder names.
+- EDF/BDF files are copied unmodified (no filtering, resampling or channel removal); only the header date, patient and recording fields were anonymised.
+
+## What was left out
+Everything that is not a raw recording: stimulus files, analysis code, derived or preprocessed data, documents, spreadsheets and archives. See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+
+## Conversion
+
+Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 512.0 Hz.
+
+## Licence and ethics status (2026-12-05)
+
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
+- Ethics approvals recorded in dataset_description.json: This study was approved by the local ethics committee of the University of Amsterdam (projects: 2015-BC-4687, 2017-BC-8257, 2019-BC-10711). This study was approved by the local ethics committee of the University of Amsterdam, and written informed consent was obtained from all participants after explanation of the experimental protocol.
+
+## At a glance
+
+- 32 participant(s); 216 EEG recording(s); task(s): cd1, cd2, hrdm, ld, vo, vrdm; device (sidecar): Biosemi; sampling 512.0 Hz (conversion is signal-identical; details in Conversion above).
