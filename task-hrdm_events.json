@@ -1,0 +1,20 @@
+{
+  "duration": {
+    "LongName": "Event duration",
+    "Description": "Duration of the event (measured from onset) in seconds. Must be zero, positive, or n/a if unavailable. A zero value indicates an impulse event.",
+    "Units": "s"
+  },
+  "onset": {
+    "LongName": "Event onset",
+    "Description": "Onset (in seconds) of the event, measured from the beginning of the acquisition of the first data point stored in the corresponding recording file. Negative onsets account for events before the first stored data point.",
+    "Units": "s"
+  },
+  "sample": {
+    "LongName": "Event sample",
+    "Description": "Onset of the event according to the sampling scheme of the recorded modality: the sample index in the recording file the events.tsv accompanies, the first sample being 0."
+  },
+  "value": {
+    "LongName": "Event marker value",
+    "Description": "Integer code read from the BioSemi Status channel of the BDF recording: the value of trigger inputs 1-8 (bits 1-8) at each sample where it changed to a non-zero value. Bits 9-16 were constant in the file and are not part of the value."
+  }
+}

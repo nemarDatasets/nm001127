@@ -1,3 +1,7 @@
+1.0.2 2026-12-05
+  - events.tsv: 510068 event rows added from the recordings' own markers/annotations (existing rows unchanged) (enrich_events).
+  - events.json: column descriptions added (enrich_events).
+
 1.0.1 2026-12-05
   - normalized SourceDatasets DOI to bare identifier.
   - added README citation section.
