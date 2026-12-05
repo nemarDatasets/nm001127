@@ -1,0 +1,81 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "S.A. Nuiten": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.21942/uva.14709420.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1101/2020.10.31.363192",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.7554/elife.64431",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.7554/elife.64431.sa1",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.7554/elife.64431.sa2",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001127",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001127",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Raw EEG dataset for manuscript: Preserved sensory processing but hampered conflict detection when stimulus input is task-irrelevant",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "39.17 GB (217 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".json",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "Raw EEG recordings from six behavioral tasks spanning two experiments, each with 24 human participants, collected to study sensory processing and conflict detection when stimulus input is task-irrelevant. The BIDS conversion contains 216 BDF recordings from 32 subject labels, sampled at 512 Hz on a Biosemi system. It is a signal-identical conversion of the original figshare deposit that accompanies the associated eLife publication.",
+  "methods_description": "EEG was recorded with a Biosemi system at 512 Hz while participants performed six behavioral tasks (cd1, cd2, hrdm, ld, vo, vrdm) across two experiments. Files were converted to BIDS without filtering, resampling or channel removal; only header date and patient fields were anonymised.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "conflict detection"
+    },
+    {
+      "term": "sensory processing"
+    },
+    {
+      "term": "task-irrelevant stimuli"
+    },
+    {
+      "term": "cognitive control"
+    }
+  ],
+  "source_hash": "d969dc74c6aaf918b64c72e40d86246bb767ebbef23ac8da13f09ba0c6492fa6"
+}
