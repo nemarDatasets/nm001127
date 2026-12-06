@@ -1,3 +1,9 @@
+1.0.3 2026-12-06
+  - Separated Experiment 1 (sub-exp1s09..sub-exp1s32, 24 subjects, 96 BDFs across tasks cd1 and vrdm) and Experiment 2 (sub-exp2s01..sub-exp2s24, 24 subjects, 120 BDFs across tasks vo, cd2, ld, and hrdm) into 48 distinct participant directories matching Nuiten et al. (2021, eLife 64431) and UvA Figshare v1.
+  - Updated all 216 *_channels.tsv files so HL, HR, VU, VD are typed EOG (4), M1/M2 earlobe/mastoid electrodes are typed EEG (66 total EEG), unconnected ECD/ECU external channels are typed MISC (2), and Status is TRIG (1).
+  - Populated BioSemi ActiveTwo / 512 Hz / 102.4 Hz / 50 Hz / CMS-DRL and per-task descriptions across all 216 *_eeg.json sidecars, added CC-BY-4.0 LICENSE, pinned SourceDatasets Version='1', trimmed EthicsApprovals to exact verbatim eLife 64431 sentence, and updated participants.tsv, participants.json, and README.
+  - Version in dataset_description.json set to 1.0.3 (was 1.0.2).
+
 1.0.2 2026-12-05
   - events.tsv: 510068 event rows added from the recordings' own markers/annotations (existing rows unchanged) (enrich_events).
   - events.json: column descriptions added (enrich_events).

@@ -1,5 +1,15 @@
 {
   "participant_id": {
-    "Description": "Subject label taken from the upstream file or folder names"
+    "Description": "Unique BIDS participant identifier separating Experiment 1 (sub-exp1s09..sub-exp1s32, 24 participants) and Experiment 2 (sub-exp2s01..sub-exp2s24, 24 participants)."
+  },
+  "experiment": {
+    "Description": "Experimental cohort from Nuiten et al. (2021, eLife 64431) and UvA Figshare v1.",
+    "Levels": {
+      "Experiment 1": "Experiment 1 (N = 24 participants, tasks cd1 and vrdm before and after conflict training).",
+      "Experiment 2": "Experiment 2 (N = 24 participants, tasks vo [twice], cd2, ld, and hrdm)."
+    }
+  },
+  "tasks": {
+    "Description": "Comma-separated list of behavioral tasks recorded for this participant."
   }
 }

@@ -1,33 +1,49 @@
-participant_id
-sub-01
-sub-02
-sub-03
-sub-04
-sub-05
-sub-06
-sub-07
-sub-08
-sub-09
-sub-10
-sub-11
-sub-12
-sub-13
-sub-14
-sub-15
-sub-16
-sub-17
-sub-18
-sub-19
-sub-20
-sub-21
-sub-22
-sub-23
-sub-24
-sub-25
-sub-26
-sub-27
-sub-28
-sub-29
-sub-30
-sub-31
-sub-32
+participant_id	experiment	tasks
+sub-exp1s09	Experiment 1	cd1,vrdm
+sub-exp1s10	Experiment 1	cd1,vrdm
+sub-exp1s11	Experiment 1	cd1,vrdm
+sub-exp1s12	Experiment 1	cd1,vrdm
+sub-exp1s13	Experiment 1	cd1,vrdm
+sub-exp1s14	Experiment 1	cd1,vrdm
+sub-exp1s15	Experiment 1	cd1,vrdm
+sub-exp1s16	Experiment 1	cd1,vrdm
+sub-exp1s17	Experiment 1	cd1,vrdm
+sub-exp1s18	Experiment 1	cd1,vrdm
+sub-exp1s19	Experiment 1	cd1,vrdm
+sub-exp1s20	Experiment 1	cd1,vrdm
+sub-exp1s21	Experiment 1	cd1,vrdm
+sub-exp1s22	Experiment 1	cd1,vrdm
+sub-exp1s23	Experiment 1	cd1,vrdm
+sub-exp1s24	Experiment 1	cd1,vrdm
+sub-exp1s25	Experiment 1	cd1,vrdm
+sub-exp1s26	Experiment 1	cd1,vrdm
+sub-exp1s27	Experiment 1	cd1,vrdm
+sub-exp1s28	Experiment 1	cd1,vrdm
+sub-exp1s29	Experiment 1	cd1,vrdm
+sub-exp1s30	Experiment 1	cd1,vrdm
+sub-exp1s31	Experiment 1	cd1,vrdm
+sub-exp1s32	Experiment 1	cd1,vrdm
+sub-exp2s01	Experiment 2	cd2,hrdm,ld,vo
+sub-exp2s02	Experiment 2	cd2,hrdm,ld,vo
+sub-exp2s03	Experiment 2	cd2,hrdm,ld,vo
+sub-exp2s04	Experiment 2	cd2,hrdm,ld,vo
+sub-exp2s05	Experiment 2	cd2,hrdm,ld,vo
+sub-exp2s06	Experiment 2	cd2,hrdm,ld,vo
+sub-exp2s07	Experiment 2	cd2,hrdm,ld,vo
+sub-exp2s08	Experiment 2	cd2,hrdm,ld,vo
+sub-exp2s09	Experiment 2	cd2,hrdm,ld,vo
+sub-exp2s10	Experiment 2	cd2,hrdm,ld,vo
+sub-exp2s11	Experiment 2	cd2,hrdm,ld,vo
+sub-exp2s12	Experiment 2	cd2,hrdm,ld,vo
+sub-exp2s13	Experiment 2	cd2,hrdm,ld,vo
+sub-exp2s14	Experiment 2	cd2,hrdm,ld,vo
+sub-exp2s15	Experiment 2	cd2,hrdm,ld,vo
+sub-exp2s16	Experiment 2	cd2,hrdm,ld,vo
+sub-exp2s17	Experiment 2	cd2,hrdm,ld,vo
+sub-exp2s18	Experiment 2	cd2,hrdm,ld,vo
+sub-exp2s19	Experiment 2	cd2,hrdm,ld,vo
+sub-exp2s20	Experiment 2	cd2,hrdm,ld,vo
+sub-exp2s21	Experiment 2	cd2,hrdm,ld,vo
+sub-exp2s22	Experiment 2	cd2,hrdm,ld,vo
+sub-exp2s23	Experiment 2	cd2,hrdm,ld,vo
+sub-exp2s24	Experiment 2	cd2,hrdm,ld,vo

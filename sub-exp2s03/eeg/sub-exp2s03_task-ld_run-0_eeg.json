@@ -1,0 +1,26 @@
+{
+  "TaskName": "ld",
+  "Manufacturer": "BioSemi",
+  "PowerLineFrequency": 50,
+  "SamplingFrequency": 512.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 1049.998046875,
+  "RecordingType": "continuous",
+  "EEGReference": "CMS/DRL",
+  "EEGGround": "CMS/DRL",
+  "EEGPlacementScheme": "64-channel extended 10-20 BioSemi montage plus M1/M2 earlobe/mastoid electrodes",
+  "EEGChannelCount": 66,
+  "EOGChannelCount": 4,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 2,
+  "TriggerChannelCount": 1,
+  "TaskDescription": "Experiment 2 auditory location discrimination task (conflicting spatial feature task-relevant): participants discriminated left vs. right speaker location of spoken Dutch 'links'/'rechts' words while ignoring word content.",
+  "ManufacturersModelName": "ActiveTwo",
+  "HardwareFilters": {
+    "LowPassFilter": {
+      "CutoffHz": 102.4,
+      "Description": "BioSemi ActiveTwo 5th-order sinc decimation filter at 512 Hz (-3 dB at 102.4 Hz; stored as 104 Hz in BDF header)"
+    }
+  }
+}
