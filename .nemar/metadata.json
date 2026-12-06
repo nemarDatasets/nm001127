@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "Raw EEG dataset for manuscript: Preserved sensory processing but hampered conflict detection when stimulus input is task-irrelevant",
-  "description": "Raw BIDS-formatted EEG recordings from two experiments, each with 24 participants, performing six behavioral tasks (cd1, cd2, hrdm, ld, vo, vrdm). The data were collected to study sensory processing and conflict detection when stimulus input is task-irrelevant. The dataset contains 216 BioSemi BDF recordings sampled at 512 Hz (about 104 hours in total) and is a signal-identical BIDS conversion of the original figshare release.",
-  "methods_description": "EEG was recorded with a BioSemi system at 512 Hz while participants performed six behavioral tasks across two experiments. Each experiment had 24 participants. Written informed consent was obtained, and the study was approved by the University of Amsterdam ethics committee.",
+  "description": "Raw 64-channel BioSemi EEG recordings from 48 participants across two experiments examining how sensory processing and conflict detection operate when auditory stimulus input is task-irrelevant. Participants performed auditory content discrimination, volume oddball, spatial location discrimination, and random-dot motion tasks with conflicting spoken Dutch words ('links'/'rechts') presented from left/right speakers. The dataset is a BIDS conversion of 216 BDF recordings, accompanying the eLife article by Nuiten et al. (2021).",
+  "methods_description": "EEG was recorded with a 64-channel BioSemi ActiveTwo system at 512 Hz, with additional EOG channels (4) and earlobe/mastoid electrodes. Experiment 1 (24 participants) comprised auditory content discrimination and vertical random-dot motion tasks, each pre- and post-training. Experiment 2 (24 participants) comprised volume oddball (pre/post training), content discrimination, location discrimination, and horizontal random-dot motion tasks. Events derive from BioSemi Status trigger channel transitions.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -17,16 +17,19 @@
       "term": "conflict detection"
     },
     {
-      "term": "sensory processing"
+      "term": "task-irrelevant stimuli"
     },
     {
-      "term": "task-irrelevant stimuli"
+      "term": "auditory processing"
+    },
+    {
+      "term": "random-dot motion"
     },
     {
       "term": "attention"
     },
     {
-      "term": "perceptual decision making"
+      "term": "BioSemi"
     }
   ],
   "related_identifiers": [
@@ -46,16 +49,6 @@
       "relation_type": "IsDescribedBy"
     },
     {
-      "identifier": "10.7554/elife.64431.sa1",
-      "identifier_type": "DOI",
-      "relation_type": "References"
-    },
-    {
-      "identifier": "10.7554/elife.64431.sa2",
-      "identifier_type": "DOI",
-      "relation_type": "References"
-    },
-    {
       "identifier": "https://github.com/nemarDatasets/nm001127",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
@@ -63,6 +56,11 @@
     {
       "identifier": "https://nemar.org/dataset/nm001127",
       "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.7554/eLife.64431",
+      "identifier_type": "DOI",
       "relation_type": "IsDescribedBy"
     }
   ],
@@ -80,5 +78,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "0771263b353636dfa461935933fe06bb8e41458c5477f32ea4e2b00ad2bc2166"
+  "source_hash": "54cf29f9acb03cf1beecf3882ec057eaf1f267333a10d03bf2b08ce71a5567c3"
 }
