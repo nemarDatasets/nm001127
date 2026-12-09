@@ -23,5 +23,6 @@
     "This study was approved by the local ethics committee of the University of Amsterdam, and written informed consent was obtained from all participants after explanation of the experimental protocol."
   ],
   "Version": "1.0.3",
-  "HowToAcknowledge": "Please cite the UvA/AUAS Figshare v1 dataset (Nuiten, 2021, \"Raw EEG dataset for manuscript: Preserved sensory processing but hampered conflict detection when stimulus input is task-irrelevant\", https://doi.org/10.21942/uva.14709420.v1) and the associated article: Nuiten, S. A., Canales-Johnson, A., Beerendonk, L., Nanuashvili, N., Fahrenfort, J. J., Bekinschtein, T., & van Gaal, S. (2021). Preserved sensory processing but hampered conflict detection when stimulus input is task-irrelevant. eLife, 10, e64431 (https://doi.org/10.7554/eLife.64431)."
+  "HowToAcknowledge": "Please cite the UvA/AUAS Figshare v1 dataset (Nuiten, 2021, \"Raw EEG dataset for manuscript: Preserved sensory processing but hampered conflict detection when stimulus input is task-irrelevant\", https://doi.org/10.21942/uva.14709420.v1) and the associated article: Nuiten, S. A., Canales-Johnson, A., Beerendonk, L., Nanuashvili, N., Fahrenfort, J. J., Bekinschtein, T., & van Gaal, S. (2021). Preserved sensory processing but hampered conflict detection when stimulus input is task-irrelevant. eLife, 10, e64431 (https://doi.org/10.7554/eLife.64431).",
+  "DatasetDOI": "10.82901/nemar.nm001127"
 }
