@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Raw EEG dataset for manuscript: Preserved sensory processing but hampered conflict detection when stimulus input is task-irrelevant",
-  "description": "Raw 64-channel BioSemi EEG recordings from 48 participants across two experiments examining how sensory processing and conflict detection operate when auditory stimulus input is task-irrelevant. Participants performed auditory content discrimination, volume oddball, spatial location discrimination, and random-dot motion tasks with conflicting spoken Dutch words ('links'/'rechts') presented from left/right speakers. The dataset is a BIDS conversion of 216 BDF recordings, accompanying the eLife article by Nuiten et al. (2021).",
-  "methods_description": "EEG was recorded with a 64-channel BioSemi ActiveTwo system at 512 Hz, with additional EOG channels (4) and earlobe/mastoid electrodes. Experiment 1 (24 participants) comprised auditory content discrimination and vertical random-dot motion tasks, each pre- and post-training. Experiment 2 (24 participants) comprised volume oddball (pre/post training), content discrimination, location discrimination, and horizontal random-dot motion tasks. Events derive from BioSemi Status trigger channel transitions.",
+  "description": "Raw 64-channel BioSemi EEG recordings from 48 participants across two experiments investigating how sensory processing and conflict detection are affected when auditory stimulus input is task-irrelevant. Tasks included auditory content and location discrimination, a volume oddball task, and random-dot motion discrimination with concurrently presented conflicting spoken Dutch words ('links'/'rechts'). The data are a BIDS conversion of the UvA/AUAS Figshare release accompanying Nuiten et al. (2021, eLife).",
+  "methods_description": "EEG was recorded at 512 Hz with a 64-channel BioSemi ActiveTwo system, plus 4 EOG channels, earlobe/mastoid electrodes and a digital trigger channel. Experiment 1 (24 participants) comprised content discrimination and vertical random-dot motion tasks, each pre- and post-training. Experiment 2 (24 participants) comprised a volume oddball task (pre- and post-training), a second content discrimination task, a location discrimination task, and a horizontal random-dot motion task.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,7 +26,18 @@
       "term": "random-dot motion"
     },
     {
-      "term": "attention"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "volume oddball"
+    },
+    {
+      "term": "sensory processing"
+    },
+    {
+      "term": "cognitive control"
     },
     {
       "term": "BioSemi"
@@ -57,11 +68,6 @@
       "identifier": "https://nemar.org/dataset/nm001127",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.7554/eLife.64431",
-      "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_general": "Dataset",
@@ -75,8 +81,9 @@
   "formats": [
     ".bdf",
     ".json",
+    ".md",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "54cf29f9acb03cf1beecf3882ec057eaf1f267333a10d03bf2b08ce71a5567c3"
+  "source_hash": "c186524818d38790da6ccde09bc6e96a37c6364179b91549fe57e7d468524f9d"
 }
